@@ -1,1 +1,28 @@
-# Thuchanhtini
+<html>
+ <head> 
+  <meta charset = "utf-8">
+  <style>
+   td {text-align: center;}
+   
+   </style>
+ </head>
+  <body> 
+    <h1>THỜI KHOÁ BIỂU</h1>
+    <table border="1" width="100%"> 
+      <tr> 
+        <th> Tiết </th> <th>Thứ Hai</th> <th>Thứ Ba</th> <th>Thứ Tư</th> <th>Thứ Năm</th> <th>Thứ Sáu</th>
+      </tr>
+      <tr>
+        <td>1</td> <td>Chào cờ</td> <td>Toán</td> <td>Văn</td> <td>Anh</td> <td>Hoá</td>
+      </tr>
+     <tr>
+       <td>2</td> <td>Toán</td> <td>Toán</td> <td>Văn</td> <td>Lí</td> <td>Văn</td>
+     </tr>
+     <tr>
+      <td>3</td> <td>Lí</td> <td>Tin</td> <td>Hoá</td> <td>Lí</td> <td>Văn</td>
+     </tr>
+     <tr>
+      <td>4</td> <td>Lí</td> <td>Tin</td> <td>Sinh</td> <td>Văn</td> <td>Anh</td>
+     </tr>
+     <tr>
+      <td colspan="6">BUỔI CHIỀU</td>
